@@ -43,18 +43,20 @@
         android:id="@+id/tvVolume"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Room Volume: -- m³"
+        android:text="Room Volume: -- m³\n(Experimental ML Estimate)"
         android:textSize="18sp"
         android:textColor="#CCCCCC"
+        android:gravity="center"
         android:layout_marginTop="8dp" />
 
     <TextView
         android:id="@+id/tvMaterial"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Material: --"
+        android:text="Material: --\n(Experimental ML Estimate)"
         android:textSize="18sp"
         android:textColor="#00E676"
+        android:gravity="center"
         android:layout_marginTop="8dp" />
 
     <TextView

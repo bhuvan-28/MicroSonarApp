@@ -14,3 +14,4 @@
 .cxx
 local.properties
 n# Diagnostic exportsndiagnostic_exports/nlightweight_diagnostics/nMicroSonar_Diagnostics.zipnMicroSonar_Lightweight_Summary.zip
+n# Diagnostic and generated zip exportsndiagnostic_exports/nlightweight_diagnostics/n*.zip

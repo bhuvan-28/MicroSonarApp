@@ -68,8 +68,8 @@ class MainActivity : AppCompatActivity() {
                     
                     // Display raw metrics
                     tvDimensions.text = String.format("%.2fm × %.2fm × %.2fm", metrics.width, metrics.length, metrics.height)
-                    tvVolume.text = String.format("Room Volume: %.1f m³", metrics.volume)
-                    tvMaterial.text = "Material: ${metrics.material}"
+                    tvVolume.text = String.format("Room Volume: %.1f m³\n(Experimental ML Estimate)", metrics.volume)
+                    tvMaterial.text = "Material: ${metrics.material}\n(Experimental ML Estimate)"
                     tvRT60.text = String.format("Reverb Time (RT60): %.2f s", metrics.rt60)
                     tvRoomType.text = metrics.roomType
                     tvConfidence.text = String.format("Confidence: %.1f%%", metrics.confidence * 100f)
@@ -100,8 +100,8 @@ class MainActivity : AppCompatActivity() {
                     
                     // Display raw metrics
                     tvDimensions.text = String.format("%.2fm × %.2fm × %.2fm", metrics.width, metrics.length, metrics.height)
-                    tvVolume.text = String.format("Room Volume: %.1f m³", metrics.volume)
-                    tvMaterial.text = "Material: ${metrics.material}"
+                    tvVolume.text = String.format("Room Volume: %.1f m³\n(Experimental ML Estimate)", metrics.volume)
+                    tvMaterial.text = "Material: ${metrics.material}\n(Experimental ML Estimate)"
                     tvRT60.text = String.format("Reverb Time (RT60): %.2f s", metrics.rt60)
                     tvRoomType.text = metrics.roomType
                     tvConfidence.text = String.format("Confidence: %.1f%%", metrics.confidence * 100f)
